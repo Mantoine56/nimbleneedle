@@ -37,9 +37,9 @@ declare global {
 const locations = [
   {
     name: "Downtown Ottawa - Preston",
-    address: "141 Preston St",
-    city: "Ottawa, ON K1R 7P4",
-    phone: "(343) 588-1300",
+    address: "153 Preston St",
+    city: "Ottawa, ON K1R 7P6",
+    phone: "(343) 558-1399",
     hoursNote: GOOGLE_MAPS_HOURS_MESSAGE,
     hoursUrl: LOCATION_LINKS.preston.hoursUrl,
     businessUrl: LOCATION_LINKS.preston.businessUrl,
@@ -49,7 +49,7 @@ const locations = [
       "Near public transit",
       "Wheelchair accessible"
     ],
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800.4928542718835!2d-75.71163!3d45.4085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce04e7311278bd%3A0x65c3031023e94dc7!2s141%20Preston%20St%2C%20Ottawa%2C%20ON%20K1R%207P4%2C%20Canada!5e0!3m2!1sen!2sca!4v1234567890123!5m2!1sen!2sca",
+    mapUrl: LOCATION_LINKS.preston.embedUrl,
     directions: LOCATION_LINKS.preston.directionsUrl
   },
   {
@@ -75,7 +75,7 @@ const contactMethods = [
   {
     method: "Phone",
     icon: Phone,
-    primary: "(343) 588-1300 - Preston St",
+    primary: "(343) 558-1399 - Preston St",
     secondary: "(343) 588-3182 - Riverside Dr",
     description: "Call either location directly",
     available: "Check Google Maps for current hours"
@@ -666,7 +666,7 @@ export default function ContactPage() {
                       {method.method === "Phone" ? (
                         <>
                           <a
-                            href="tel:3435881300"
+                            href="tel:3435581399"
                             className="text-lg font-semibold text-pink-600 hover:text-pink-700 transition-colors duration-300 block mb-1 cursor-pointer"
                             aria-label="Call Preston Street location"
                           >
@@ -1019,15 +1019,15 @@ export default function ContactPage() {
                       rel="noopener noreferrer"
                       className="group block hover:text-pink-400 transition-colors"
                     >
-                      <p className="font-medium">141 Preston St</p>
-                      <p>Ottawa, ON K1R 7P4</p>
+                      <p className="font-medium">153 Preston St</p>
+                      <p>Ottawa, ON K1R 7P6</p>
                     </a>
                   </div>
 
                   <div className="flex items-center space-x-3">
                     <Phone className="h-5 w-5 text-pink-400 flex-shrink-0" />
-                    <a href="tel:3435881300" className="hover:text-pink-400 transition-colors font-medium">
-                      (343) 588-1300
+                    <a href="tel:3435581399" className="hover:text-pink-400 transition-colors font-medium">
+                      (343) 558-1399
                     </a>
                   </div>
 

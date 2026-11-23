@@ -29,8 +29,8 @@ const locations: Location[] = [
   {
     id: 'preston',
     name: 'Downtown Ottawa - Preston',
-    address: '141 Preston St, Ottawa, ON K1R 7P4',
-    phone: '(343) 588-1300',
+    address: '153 Preston St, Ottawa, ON K1R 7P6',
+    phone: '(343) 558-1399',
     // Same direct directions link for the Preston location.
     mapUrl: LOCATION_LINKS.preston.directionsUrl,
     businessUrl: LOCATION_LINKS.preston.businessUrl,

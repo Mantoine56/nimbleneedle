@@ -115,7 +115,7 @@ export const blogPosts: BlogPost[] = [
       <h2>Your Ottawa Tailoring Partner</h2>
       <p>At Nimble Needle Tailoring, serving Ottawa's Preston Street and Riverside Drive communities, we're committed to helping you maintain your clothing investments. Our master tailors provide ongoing support and maintenance services to ensure your altered garments look impeccable for years.</p>
 
-      <p>Located conveniently at 141 Preston Street and 3681 Riverside Dr in Ottawa, we offer complimentary care consultations for all our alteration clients. Visit us for touch-ups, maintenance advice, or emergency repairs. Our multilingual team serves customers in English, Arabic, and Kurdish, seven days a week.</p>
+      <p>Located conveniently at 153 Preston Street and 3681 Riverside Dr in Ottawa, we offer complimentary care consultations for all our alteration clients. Visit us for touch-ups, maintenance advice, or emergency repairs. Our multilingual team serves customers in English, Arabic, and Kurdish, seven days a week.</p>
 
       <p><strong>Contact Nimble Needle today to schedule your garment care consultation and protect your tailoring investment.</strong></p>
     `,
@@ -242,7 +242,7 @@ export const blogPosts: BlogPost[] = [
       </ul>
 
       <h2>Why Choose Nimble Needle for Ottawa Wedding Dress Alterations</h2>
-      <p>Located in the heart of Ottawa at 141 Preston Street and 3681 Riverside Dr, Nimble Needle has been Ottawa's trusted bridal alteration specialist for over two decades. Our master tailors understand the unique needs of Ottawa brides and provide:</p>
+      <p>Located in the heart of Ottawa at 153 Preston Street and 3681 Riverside Dr, Nimble Needle has been Ottawa's trusted bridal alteration specialist for over two decades. Our master tailors understand the unique needs of Ottawa brides and provide:</p>
 
       <ul>
         <li><strong>Specialized bridal experience:</strong> Thousands of wedding dresses altered with precision</li>
@@ -374,7 +374,7 @@ export const blogPosts: BlogPost[] = [
       </ul>
 
       <h2>Nimble Needle's Commitment to Ottawa's Sustainable Fashion Future</h2>
-      <p>Located at 141 Preston Street and 3681 Riverside Dr, Nimble Needle proudly supports Ottawa's sustainable fashion movement through:</p>
+      <p>Located at 153 Preston Street and 3681 Riverside Dr, Nimble Needle proudly supports Ottawa's sustainable fashion movement through:</p>
 
       <ul>
         <li><strong>Eco-conscious practices:</strong> Minimal waste production and responsible fabric disposal</li>
@@ -680,7 +680,7 @@ export const blogPosts: BlogPost[] = [
       <p>While tailors can fix a wide variety of issues through clothing alterations, some changes are limited by the garment's construction and fabric. Major structural alterations, like completely resizing a suit or drastically changing a garment's style, may not be feasible or cost-effective. It's always best to consult with your tailor to understand what's possible for your specific clothing item.</p>
 
       <h2>Ready to Experience the Perfect Fit?</h2>
-      <p>If you're looking for expert clothing alterations and tailoring services in Ottawa, visit Nimble Needle Tailoring at either of our locations at 141 Preston Street or 3681 Riverside Dr. Our skilled team will bring your wardrobe to its full potential through expert craftsmanship and friendly service.</p>
+      <p>If you're looking for expert clothing alterations and tailoring services in Ottawa, visit Nimble Needle Tailoring at either of our locations at 153 Preston Street or 3681 Riverside Dr. Our skilled team will bring your wardrobe to its full potential through expert craftsmanship and friendly service.</p>
       
       <p>Contact us or visit our store about your tailoring concerns. We are your one-stop shop for all your tailoring and clothing alteration needs in Ottawa. We can serve you in English, Arabic, and Kurdish 7 days a week.</p>
     `,

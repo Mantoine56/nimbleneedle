@@ -12,7 +12,7 @@ export default function SocialSidebar() {
         window.open('https://www.instagram.com/nimble.needle.tailoring', '_blank');
         break;
       case 'call':
-        window.open('tel:3435881300');
+        window.open('tel:3435581399');
         break;
     }
   };

@@ -212,12 +212,12 @@ export const features = [
 export const locations = [
   {
     name: "Downtown Ottawa - Preston",
-    address: "141 Preston St, Ottawa, ON K1R 7P4",
-    phone: "(343) 588-1300",
+    address: "153 Preston St, Ottawa, ON K1R 7P6",
+    phone: "(343) 558-1399",
     hoursNote: GOOGLE_MAPS_HOURS_MESSAGE,
     hoursUrl: LOCATION_LINKS.preston.hoursUrl,
     businessUrl: LOCATION_LINKS.preston.businessUrl,
-    mapUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800.4928542718835!2d-75.71163!3d45.4085!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce04e7311278bd%3A0x65c3031023e94dc7!2s141%20Preston%20St%2C%20Ottawa%2C%20ON%20K1R%207P4%2C%20Canada!5e0!3m2!1sen!2sca!4v1234567890123!5m2!1sen!2sca",
+    mapUrl: LOCATION_LINKS.preston.embedUrl,
     directions: LOCATION_LINKS.preston.directionsUrl,
     delay: 0
   },

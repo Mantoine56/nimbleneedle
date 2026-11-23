@@ -235,8 +235,8 @@ Timestamp: ${new Date().toLocaleString('en-CA', { timeZone: 'America/Toronto' })
               
               <div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #d1d5db; margin: 15px 0;">
                 <h4 style="color: #ec4899; margin: 0 0 10px 0;">Downtown Ottawa - Preston</h4>
-                <p style="margin: 5px 0; color: #374151;">📍 141 Preston St, Ottawa, ON K1R 7P4</p>
-                <p style="margin: 5px 0; color: #374151;">📞 (343) 588-1300</p>
+                <p style="margin: 5px 0; color: #374151;">📍 153 Preston St, Ottawa, ON K1R 7P6</p>
+                <p style="margin: 5px 0; color: #374151;">📞 (343) 558-1399</p>
               </div>
               
               <div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #d1d5db; margin: 15px 0;">

@@ -63,15 +63,15 @@ export default function Footer() {
                     rel="noopener noreferrer"
                     className="group block hover:text-pink-400 transition-colors"
                   >
-                    <p className="font-medium">141 Preston St</p>
-                    <p>Ottawa, ON K1R 7P4</p>
+                    <p className="font-medium">153 Preston St</p>
+                    <p>Ottawa, ON K1R 7P6</p>
                   </a>
                 </div>
 
                 <div className="flex items-center space-x-3">
                   <Phone className="h-5 w-5 text-pink-400 flex-shrink-0" />
-                  <a href="tel:3435881300" className="hover:text-pink-400 transition-colors font-medium">
-                    (343) 588-1300
+                  <a href="tel:3435581399" className="hover:text-pink-400 transition-colors font-medium">
+                    (343) 558-1399
                   </a>
                 </div>
 
