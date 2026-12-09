@@ -120,7 +120,7 @@ The site is configured for static export (`output: 'export'`) with:
 ## Business Information
 
 ### Locations
-1. **Downtown Ottawa - Preston**: 141 Preston St, (343) 588-1300
+1. **Downtown Ottawa - Preston**: 153 Preston St, +1 613-231-3357
 2. **New Location - Riverside**: 3681 Riverside Dr, (343) 588-3182
 
 ### Services

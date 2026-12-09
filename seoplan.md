@@ -53,9 +53,9 @@ Key Points to Highlight:
 <meta name="description" content="Friendly, Expert Tailoring Clothing Alteration and Tailoring Services Your one-stop shop for all your tailoring, seamstress, and clothing alteration needs in Ottawa! Experience Our Hassle-Free Clothing Services We handle all fabrics and styles Alterations and Repairs Wedding Dresses, Jackets, Suits, Pants, Shirts, Dresses, Skirts,Fitting Bridalwear and Eveningwear,Patching and Repairing Household Textiles Custom and Retail Suits">
 ```
 
-#### **Proposed New Meta Description** (155 chars)
+#### **Proposed New Meta Description** (143 chars)
 ```html
-<meta name="description" content="Expert tailoring & clothing alterations in Ottawa. No appointment needed! Family-run business serving Preston & Riverside. Call (343) 588-1300">
+<meta name="description" content="Expert tailoring & clothing alterations in Ottawa. No appointment needed! Family-run business serving Preston & Riverside. Call +1 613-231-3357">
 ```
 
 #### **Add Missing Meta Tags**
@@ -210,8 +210,8 @@ We are proud to be an Ottawa company that delivers top-quality services to our c
 ## Two Convenient Ottawa Locations
 
 ### Downtown Ottawa - Preston
-**Address:** 141 Preston St, Ottawa, ON K1R 7P4
-**Phone:** (343) 588-1300
+**Address:** 153 Preston St, Ottawa, ON K1R 7P6
+**Phone:** +1 613-231-3357
 **Hours:** Please check the Preston Google Maps profile for current hours.
 
 ### New Location - Riverside  
