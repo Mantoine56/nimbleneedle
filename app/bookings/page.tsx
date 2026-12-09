@@ -21,14 +21,14 @@ import Navigation from '@/components/Navigation';
 import SocialSidebar from '@/components/SocialSidebar';
 import Breadcrumb from '@/components/Breadcrumb';
 import Footer from '@/components/Footer';
+import { PRESTON_PHONE, PRESTON_PHONE_HREF } from '@/lib/location-phone';
 
 // Location data with service mappings
 const locations = {
   preston: {
     name: 'Preston St (Downtown)',
     address: '153 Preston St, Ottawa, ON K1R 7P6',
-    phone: '(343) 558-1399',
-    phoneNumber: '3435581399',
+    phone: PRESTON_PHONE,
     // Prebuild a Google Maps directions link to keep address taps consistent everywhere.
     directions: 'https://www.google.com/maps/dir/?api=1&destination=153+Preston+St,+Ottawa,+ON+K1R+7P6',
     services: [
@@ -59,7 +59,6 @@ const locations = {
     name: 'Riverside & Uplands',
     address: '3681 Riverside Dr, Ottawa, ON K1V 1H7',
     phone: '(343) 588-3182',
-    phoneNumber: '3435883182',
     directions: 'https://www.google.com/maps/dir/?api=1&destination=3681+Riverside+Dr,+Ottawa,+ON+K1V+1H7',
     services: [
       {
@@ -476,10 +475,10 @@ export default function BookingsPage() {
                 </div>
                 <Button 
                   className="bg-gradient-to-r from-pink-500 to-pink-600 hover:from-pink-600 hover:to-pink-700 text-white px-6 py-3 text-lg font-semibold rounded-full shadow-lg shadow-pink-500/25 hover:shadow-pink-500/40 transition-all duration-300 transform hover:scale-105 inline-flex items-center space-x-2"
-                  onClick={() => window.open('tel:3435581399', '_self')}
+                  onClick={() => window.open(PRESTON_PHONE_HREF, '_self')}
                 >
                   <Phone className="h-5 w-5" />
-                  <span>(343) 558-1399</span>
+                  <span>{PRESTON_PHONE}</span>
                 </Button>
               </div>
               

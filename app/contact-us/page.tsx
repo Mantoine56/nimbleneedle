@@ -26,6 +26,7 @@ import SocialSidebar from '@/components/SocialSidebar';
 import Breadcrumb from '@/components/Breadcrumb';
 import { useState, useEffect, useRef } from 'react';
 import { GOOGLE_MAPS_HOURS_MESSAGE, LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE, PRESTON_PHONE_HREF, getPhoneHref } from '@/lib/location-phone';
 
 declare global {
   // Turnstile runtime injected by Cloudflare; typed as any for simplicity.
@@ -39,7 +40,7 @@ const locations = [
     name: "Downtown Ottawa - Preston",
     address: "153 Preston St",
     city: "Ottawa, ON K1R 7P6",
-    phone: "(343) 558-1399",
+    phone: PRESTON_PHONE,
     hoursNote: GOOGLE_MAPS_HOURS_MESSAGE,
     hoursUrl: LOCATION_LINKS.preston.hoursUrl,
     businessUrl: LOCATION_LINKS.preston.businessUrl,
@@ -75,7 +76,7 @@ const contactMethods = [
   {
     method: "Phone",
     icon: Phone,
-    primary: "(343) 558-1399 - Preston St",
+    primary: `${PRESTON_PHONE} - Preston St`,
     secondary: "(343) 588-3182 - Riverside Dr",
     description: "Call either location directly",
     available: "Check Google Maps for current hours"
@@ -424,7 +425,7 @@ export default function ContactPage() {
                           </Button>
                           <Button
                             onClick={() => {
-                              window.open(`tel:${location.phone.replace(/[^\d]/g, '')}`);
+                              window.open(getPhoneHref(location.phone));
                               setIsLocationPopupOpen(false);
                             }}
                             size="sm"
@@ -666,7 +667,7 @@ export default function ContactPage() {
                       {method.method === "Phone" ? (
                         <>
                           <a
-                            href="tel:3435581399"
+                            href={PRESTON_PHONE_HREF}
                             className="text-lg font-semibold text-pink-600 hover:text-pink-700 transition-colors duration-300 block mb-1 cursor-pointer"
                             aria-label="Call Preston Street location"
                           >
@@ -773,7 +774,7 @@ export default function ContactPage() {
                     <div className="flex items-center space-x-3">
                       <Phone className="h-5 w-5 text-pink-500 flex-shrink-0" />
                       <a
-                        href={`tel:${location.phone.replace(/[^\d]/g, '')}`}
+                        href={getPhoneHref(location.phone)}
                         className="text-gray-700 hover:text-pink-600 transition-colors font-medium"
                       >
                         {location.phone}
@@ -820,7 +821,7 @@ export default function ContactPage() {
                     <Button
                       variant="outline"
                       className="border-pink-500 text-pink-600 hover:bg-pink-50"
-                      onClick={() => window.open(`tel:${location.phone.replace(/[^\d]/g, '')}`, '_self')}
+                      onClick={() => window.open(getPhoneHref(location.phone), '_self')}
                     >
                       <Phone className="h-4 w-4" />
                     </Button>
@@ -1026,8 +1027,8 @@ export default function ContactPage() {
 
                   <div className="flex items-center space-x-3">
                     <Phone className="h-5 w-5 text-pink-400 flex-shrink-0" />
-                    <a href="tel:3435581399" className="hover:text-pink-400 transition-colors font-medium">
-                      (343) 558-1399
+                    <a href={PRESTON_PHONE_HREF} className="hover:text-pink-400 transition-colors font-medium">
+                      {PRESTON_PHONE}
                     </a>
                   </div>
 

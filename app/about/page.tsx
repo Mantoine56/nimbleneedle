@@ -29,6 +29,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import GoogleReviewsSection from '@/components/GoogleReviewsSection';
 import { locations } from '@/lib/data';
 import { GOOGLE_MAPS_HOURS_MESSAGE, LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE, PRESTON_PHONE_HREF } from '@/lib/location-phone';
 
 const teamValues = [
   {
@@ -287,7 +288,7 @@ export default function AboutPage() {
                         <h4 className="font-semibold text-gray-900 font-montserrat mb-2">{location.name}</h4>
                         <Button
                           onClick={() => {
-                            window.open(`tel:${location.phone.replace(/[^\d]/g, '')}`);
+                            window.open(location.phoneHref);
                             setIsCallPopupOpen(false);
                           }}
                           className="w-full bg-blue-500 hover:bg-blue-600 text-white text-sm"
@@ -352,7 +353,7 @@ export default function AboutPage() {
                           </Button>
                           <Button
                             onClick={() => {
-                              window.open(`tel:${location.phone.replace(/[^\d]/g, '')}`);
+                              window.open(location.phoneHref);
                               setIsLocationPopupOpen(false);
                             }}
                             size="sm"
@@ -473,8 +474,8 @@ export default function AboutPage() {
 
                   <div className="flex items-center space-x-3">
                     <Phone className="h-5 w-5 text-pink-400 flex-shrink-0" />
-                    <a href="tel:3435581399" className="hover:text-pink-400 transition-colors font-medium">
-                      (343) 558-1399
+                    <a href={PRESTON_PHONE_HREF} className="hover:text-pink-400 transition-colors font-medium">
+                      {PRESTON_PHONE}
                     </a>
                   </div>
 

@@ -1,6 +1,7 @@
 // Data constants moved from page.tsx to reduce bundle size
 import { Heart, Shield, MessageCircle, Award } from 'lucide-react';
 import { GOOGLE_MAPS_HOURS_MESSAGE, LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE, getPhoneHref } from '@/lib/location-phone';
 
 export const testimonials = [
   {
@@ -213,7 +214,7 @@ export const locations = [
   {
     name: "Downtown Ottawa - Preston",
     address: "153 Preston St, Ottawa, ON K1R 7P6",
-    phone: "(343) 558-1399",
+    phone: PRESTON_PHONE,
     hoursNote: GOOGLE_MAPS_HOURS_MESSAGE,
     hoursUrl: LOCATION_LINKS.preston.hoursUrl,
     businessUrl: LOCATION_LINKS.preston.businessUrl,
@@ -232,7 +233,7 @@ export const locations = [
     directions: LOCATION_LINKS.riverside.directionsUrl,
     delay: 300
   }
-];
+].map(location => ({ ...location, phoneHref: getPhoneHref(location.phone) }));
 
 export const detailedReviews = [
   {

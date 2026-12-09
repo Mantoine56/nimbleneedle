@@ -4,6 +4,7 @@ import { Button } from '@/components/ui/button';
 import { MapPin, Phone, Clock, Mail, Facebook, Instagram, ExternalLink } from 'lucide-react';
 import Image from 'next/image';
 import { GOOGLE_MAPS_HOURS_MESSAGE, LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE, PRESTON_PHONE_HREF } from '@/lib/location-phone';
 
 export default function Footer() {
   return (
@@ -70,8 +71,8 @@ export default function Footer() {
 
                 <div className="flex items-center space-x-3">
                   <Phone className="h-5 w-5 text-pink-400 flex-shrink-0" />
-                  <a href="tel:3435581399" className="hover:text-pink-400 transition-colors font-medium">
-                    (343) 558-1399
+                  <a href={PRESTON_PHONE_HREF} className="hover:text-pink-400 transition-colors font-medium">
+                    {PRESTON_PHONE}
                   </a>
                 </div>
 

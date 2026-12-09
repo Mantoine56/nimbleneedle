@@ -647,7 +647,7 @@ export default function Home() {
                           Get Directions
                         </Button>
                         <Button
-                          onClick={() => window.location.href = `tel:${location.phone.replace(/[^0-9]/g, '')}`}
+                          onClick={() => window.location.href = location.phoneHref}
                           variant="outline"
                           className="border-pink-500 text-pink-600 hover:bg-pink-50 flex-1">
                           <Phone className="h-4 w-4 mr-2" />

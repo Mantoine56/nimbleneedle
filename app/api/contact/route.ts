@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import nodemailer from 'nodemailer';
 import { GOOGLE_MAPS_HOURS_MESSAGE, LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE } from '@/lib/location-phone';
 
 // Email configuration for Gmail
 const transporter = nodemailer.createTransport({
@@ -236,7 +237,7 @@ Timestamp: ${new Date().toLocaleString('en-CA', { timeZone: 'America/Toronto' })
               <div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #d1d5db; margin: 15px 0;">
                 <h4 style="color: #ec4899; margin: 0 0 10px 0;">Downtown Ottawa - Preston</h4>
                 <p style="margin: 5px 0; color: #374151;">📍 153 Preston St, Ottawa, ON K1R 7P6</p>
-                <p style="margin: 5px 0; color: #374151;">📞 (343) 558-1399</p>
+                <p style="margin: 5px 0; color: #374151;">📞 ${PRESTON_PHONE}</p>
               </div>
               
               <div style="background: white; padding: 15px; border-radius: 8px; border: 1px solid #d1d5db; margin: 15px 0;">

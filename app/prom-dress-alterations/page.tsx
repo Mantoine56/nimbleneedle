@@ -203,7 +203,7 @@ export default function PromDressAlterationsPage() {
                         <h4 className="font-semibold text-gray-900 font-montserrat mb-2">{location.name}</h4>
                         <Button
                           onClick={() => {
-                            window.open(`tel:${location.phone.replace(/[^\d]/g, '')}`);
+                            window.open(location.phoneHref);
                             setIsCallPopupOpen(false);
                           }}
                           className="w-full bg-blue-500 hover:bg-blue-600 text-white text-sm"

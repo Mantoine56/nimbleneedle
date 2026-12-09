@@ -4,6 +4,7 @@ import { League_Spartan, Montserrat, Poppins } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/react';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import { LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE } from '@/lib/location-phone';
 
 const leagueSpartan = League_Spartan({
   subsets: ['latin'],
@@ -27,10 +28,12 @@ const poppins = Poppins({
   display: 'swap'
 });
 
+const description = `Expert tailoring & clothing alterations in Ottawa. No appointment needed! Preston ${PRESTON_PHONE} | Riverside (343) 588-3182`;
+
 export const metadata: Metadata = {
   metadataBase: new URL('https://nimbleneedle.ca'),
   title: 'Nimble Needle - Professional Clothing Alterations & Tailoring Services',
-  description: 'Expert tailoring & clothing alterations in Ottawa. No appointment needed! Preston (343) 558-1399 | Riverside (343) 588-3182',
+  description,
   keywords: 'Ottawa tailoring, clothing alterations, dress alterations, wedding dress alterations, suit alterations, zipper repair, Preston Street, Riverside Drive',
   authors: [{ name: 'Nimble Needle Tailoring' }],
   robots: 'index, follow',
@@ -50,7 +53,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Nimble Needle - Professional Tailoring Services',
-    description: 'Expert tailoring & clothing alterations in Ottawa. No appointment needed! Preston (343) 558-1399 | Riverside (343) 588-3182',
+    description,
     type: 'website',
     url: 'https://nimbleneedle.ca',
     siteName: 'Nimble Needle Tailoring',
@@ -96,9 +99,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
               "@type": "LocalBusiness",
               "@id": "https://nimbleneedle.ca/#business",
               "name": "Nimble Needle Tailoring",
-              "description": "Expert tailoring & clothing alterations in Ottawa. No appointment needed! Preston (343) 558-1399 | Riverside (343) 588-3182",
+              description,
               "url": "https://nimbleneedle.ca",
-              "telephone": ["(343) 558-1399", "(343) 588-3182"],
+              "telephone": [PRESTON_PHONE, "(343) 588-3182"],
               "email": "info@nimbleneedle.ca",
               "priceRange": "$$",
               "currenciesAccepted": "CAD",

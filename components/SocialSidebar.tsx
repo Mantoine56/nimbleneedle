@@ -1,6 +1,7 @@
 "use client";
 
 import { Facebook, Instagram, Phone } from 'lucide-react';
+import { PRESTON_PHONE_HREF } from '@/lib/location-phone';
 
 export default function SocialSidebar() {
   const handleSocialClick = (platform: string) => {
@@ -12,7 +13,7 @@ export default function SocialSidebar() {
         window.open('https://www.instagram.com/nimble.needle.tailoring', '_blank');
         break;
       case 'call':
-        window.open('tel:3435581399');
+        window.open(PRESTON_PHONE_HREF);
         break;
     }
   };

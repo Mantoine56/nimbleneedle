@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Phone, MapPin, ChevronDown, Calendar, Clock, ExternalLink } from 'lucide-react';
 import { GOOGLE_MAPS_HOURS_MESSAGE, LOCATION_LINKS } from '@/lib/location-links';
+import { PRESTON_PHONE, getPhoneHref } from '@/lib/location-phone';
 
 interface Location {
   id: string;
@@ -30,7 +31,7 @@ const locations: Location[] = [
     id: 'preston',
     name: 'Downtown Ottawa - Preston',
     address: '153 Preston St, Ottawa, ON K1R 7P6',
-    phone: '(343) 558-1399',
+    phone: PRESTON_PHONE,
     // Same direct directions link for the Preston location.
     mapUrl: LOCATION_LINKS.preston.directionsUrl,
     businessUrl: LOCATION_LINKS.preston.businessUrl,
@@ -54,7 +55,7 @@ export default function LocationSelector() {
   }, []);
 
   const handleCall = (phone: string) => {
-    window.open(`tel:${phone.replace(/[^\d]/g, '')}`);
+    window.open(getPhoneHref(phone));
   };
 
   const handleDirections = (mapUrl: string) => {
