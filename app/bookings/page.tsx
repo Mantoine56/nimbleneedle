@@ -21,6 +21,7 @@ import Navigation from '@/components/Navigation';
 import SocialSidebar from '@/components/SocialSidebar';
 import Breadcrumb from '@/components/Breadcrumb';
 import Footer from '@/components/Footer';
+import RibersSuitsPromo from '@/components/RibersSuitsPromo';
 import { PRESTON_PHONE, PRESTON_PHONE_HREF } from '@/lib/location-phone';
 
 // Location data with service mappings
@@ -499,6 +500,8 @@ export default function BookingsPage() {
           </div>
         </div>
       </section>
+
+      <RibersSuitsPromo variant="bookings" />
 
       <Footer />
     </div>

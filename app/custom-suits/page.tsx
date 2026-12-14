@@ -51,19 +51,19 @@ const serviceOptions = [
 
 const ribersSuitsCollections = [
   {
-    name: "Giorgio Fiorelli",
-    description: "Ready-to-wear Italian-inspired suits with timeless elegance. Available in Navy, Beige, Off White, and Snow White.",
-    link: "https://riberssuits.ca/suits"
+    name: "Wedding & Groomsmen Suits",
+    description: "Coordinated suits for the groom and wedding party — fitted in-house at both Preston St and Riverside Dr showrooms.",
+    link: "https://www.riberssuits.ca/services/wedding-suits?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits"
   },
   {
-    name: "Carlo Lusso",
-    description: "Premium off-the-rack suiting with modern cuts and luxurious fabrics for the contemporary gentleman.",
-    link: "https://riberssuits.ca/suits"
+    name: "4000 Rock Wool Collection",
+    description: "Signature Super 120s wool suiting in timeless and seasonal colourways, tailored to your exact measurements.",
+    link: "https://www.riberssuits.ca/collections/4000-rock-wool-collection?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits"
   },
   {
-    name: "Enzo Tovare",
-    description: "Sophisticated retail designs combining traditional craftsmanship with contemporary style.",
-    link: "https://riberssuits.ca/suits"
+    name: "Custom & Italian Tailoring",
+    description: "Made-to-measure and curated Italian-style suits for business and formal occasions, backed by our 30-Day Perfect Fit Guarantee.",
+    link: "https://www.riberssuits.ca/services/custom-made-suits?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits"
   }
 ];
 
@@ -201,7 +201,7 @@ export default function CustomSuitsPage() {
               {/* Contact Buttons */}
               <div className="flex flex-col sm:flex-row gap-4 relative">
                 <Button
-                  onClick={() => window.location.href = 'https://www.riberssuits.ca/bookings'}
+                  onClick={() => window.location.href = 'https://www.riberssuits.ca/bookings?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits_hero'}
                   className="bg-gradient-to-r from-pink-500 to-pink-600 hover:from-pink-600 hover:to-pink-700 text-white px-8 py-3 text-lg font-semibold rounded-full shadow-lg shadow-pink-500/25 hover:shadow-pink-500/40 transition-all duration-300 transform hover:scale-105"
                 >
                   <Clock className="h-5 w-5 mr-2" />

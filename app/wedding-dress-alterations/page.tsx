@@ -10,6 +10,7 @@ import SocialSidebar from '@/components/SocialSidebar';
 import Breadcrumb from '@/components/Breadcrumb';
 import Footer from '@/components/Footer';
 import GoogleReviewsSection from '@/components/GoogleReviewsSection';
+import RibersSuitsPromo from '@/components/RibersSuitsPromo';
 import { locations } from '@/lib/data';
 
 const serviceFeatures = [
@@ -448,6 +449,9 @@ export default function WeddingDressAlterationsPage() {
           </div>
         </div>
       </section>
+
+      {/* Sister Brand Cross-Promo */}
+      <RibersSuitsPromo variant="wedding" />
 
       {/* Google Reviews Section */}
       <GoogleReviewsSection 

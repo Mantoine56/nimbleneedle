@@ -291,7 +291,7 @@ export default function Home() {
                       {/* Learn More Link */}
                       <button
                         onClick={() => {
-                          const serviceLinks = ['/clothing-alterations', '/services', '/zipper-repair'];
+                          const serviceLinks = ['/clothing-alterations', '/custom-suits', '/zipper-repair'];
                           window.location.href = serviceLinks[index] || '/services';
                         }}
                         className="group/btn inline-flex items-center text-pink-600 hover:text-pink-700 font-semibold text-sm transition-all duration-300 transform group-hover:translate-x-1">
