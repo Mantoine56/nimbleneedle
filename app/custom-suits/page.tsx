@@ -52,16 +52,19 @@ const serviceOptions = [
 const ribersSuitsCollections = [
   {
     name: "Wedding & Groomsmen Suits",
+    badge: "Wedding & Group",
     description: "Coordinated suits for the groom and wedding party — fitted in-house at both Preston St and Riverside Dr showrooms.",
     link: "https://www.riberssuits.ca/services/wedding-suits?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits"
   },
   {
     name: "4000 Rock Wool Collection",
+    badge: "Super 120s Wool",
     description: "Signature Super 120s wool suiting in timeless and seasonal colourways, tailored to your exact measurements.",
     link: "https://www.riberssuits.ca/collections/4000-rock-wool-collection?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits"
   },
   {
     name: "Custom & Italian Tailoring",
+    badge: "Made to Measure",
     description: "Made-to-measure and curated Italian-style suits for business and formal occasions, backed by our 30-Day Perfect Fit Guarantee.",
     link: "https://www.riberssuits.ca/services/custom-made-suits?utm_source=nimbleneedle&utm_medium=referral&utm_campaign=cross_brand&utm_content=custom_suits"
   }
@@ -350,7 +353,7 @@ export default function CustomSuitsPage() {
                         <Diamond className="h-8 w-8 text-pink-400" />
                       </div>
                       <Badge variant="outline" className="border-pink-500/30 text-pink-300 bg-pink-500/10 text-xs">
-                        Ready to Wear
+                        {collection.badge}
                       </Badge>
                     </div>
                     <h3 className="text-xl font-semibold text-white mb-3 font-montserrat group-hover:text-pink-400 transition-colors duration-300">
